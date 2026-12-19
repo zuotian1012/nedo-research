@@ -1,0 +1,165 @@
+{
+  "argv": [
+    "research/reports/logspherehd01/record_hd.py",
+    "research/results/logspherehd01/low/log",
+    "log",
+    "--resolution",
+    "51"
+  ],
+  "config": {
+    "network": {
+      "width": 96,
+      "depth": 1,
+      "initial_scale": 0.0001
+    },
+    "material": {
+      "density": 0.4,
+      "tri_ke": 20.0,
+      "tri_ka": 40.0,
+      "edge_ke": 0.003,
+      "friction": 0.6,
+      "cloth_friction": 0.6
+    },
+    "physics": {
+      "dt": 0.0033333333333333335,
+      "gravity": 9.81,
+      "damping_rate": 0.0,
+      "body_contact_radius": 0.002,
+      "body_contact_stiffness": 1000.0,
+      "cloth_contact_radius": 0.002,
+      "cloth_contact_stiffness": 1000.0,
+      "friction_eps": 0.01
+    },
+    "solver": {
+      "iterations": 15,
+      "cuda_graph": true,
+      "reuse_contacts": true,
+      "dat": true,
+      "query_radius": 0.02,
+      "dat_gamma": 0.85,
+      "initialization": "adaptive",
+      "rest_exclusion_radius": 0.0,
+      "filter_rings": 1,
+      "edge_eps": 1e-05,
+      "vt_buffer_size": null,
+      "ee_buffer_size": null,
+      "grid_row_reserve": null,
+      "graph_pair_reserve": null
+    }
+  },
+  "plan": {
+    "base_config": "../../config.yaml",
+    "material": {
+      "density": 0.4,
+      "tri_ke": 20.0,
+      "tri_ka": 40.0,
+      "edge_ke": 0.003,
+      "cloth_friction": 0.6
+    },
+    "solver": {
+      "iterations": 15
+    },
+    "save_stride": 10,
+    "check_stride": 60,
+    "scene": {
+      "type": "cloth_sphere",
+      "side": 1.1,
+      "resolution": 51,
+      "layers": 5,
+      "layer_gap": 0.008,
+      "layer_rotation_step_degrees": 18.0,
+      "height": 0.1,
+      "sphere_radius": 0.2,
+      "sphere_subdivisions": 4,
+      "ground_side": 3.6,
+      "ground_thickness": 0.1,
+      "settle_seconds": 2.0,
+      "rotation_seconds": 2.0,
+      "hold_seconds": 2.0
+    },
+    "render": {
+      "center": [
+        0,
+        0.35,
+        0
+      ],
+      "parallel_scale": 0.85,
+      "direction": [
+        2.0,
+        1.2,
+        3.0
+      ]
+    }
+  },
+  "law": "log",
+  "vertices": 13005,
+  "faces": 25000,
+  "mass_kg": 2.420000122179772,
+  "external_dat": true,
+  "execution": "serial eager, prepare through finish with finite gradient and gap guards, synchronized per step. Trial 0 warmup.",
+  "input_hash": {
+    "rest": "c46952bc17790bbf76857abeba4d4b629b789445f03a59ad5aaa664b93a762a0",
+    "x": "c46952bc17790bbf76857abeba4d4b629b789445f03a59ad5aaa664b93a762a0",
+    "v": "a8932f8c9d3afeb14a0027aa8e09cae1fd53784469de08af1747abdaff6695e2",
+    "f": "0177f1126528551be3e5ce381f0023b34de6ee4048550ed6feb0ac9d13e05162",
+    "body": "6d5fa46a3f59de8cadcaf0617bc8dccf3afcc435485b71e8c95f0ee7f871bd93",
+    "g": "2553ddd8484dc975c9dbc3c34103e122c5314a2138dc762225af9c9e4c12f9a1"
+  },
+  "git": "8124a20d8c7964363c15894e8ec17691702f2ab3",
+  "python": "3.11.8",
+  "torch": "2.14.1+cu126",
+  "warp": "1.18.0",
+  "cuda": "12.6",
+  "gpu": "NVIDIA GeForce RTX 3060 Ti",
+  "sha256": {
+    "research/reports/logspherehd01/record_hd.py": "5168915b74876f212f6118d76988a89275fcdf13d6d7904ffa91b578202de249",
+    "research/reports/logspherehd01/run_hd.py": "7848c75f7f4877d18bf4b4975d9ec24ae44750b29fdd004eb820797e189de5ff",
+    "research/log_barrier/check.py": "d40c6997983b75e1e6f3bdb8145fe9315b12573664ca7b8ba8659a9a7c74beaf",
+    "research/log_barrier/law.py": "facb5851b5ecbd5cb5191cad04689cac7aefd3f7619700c4501091f1279462ff",
+    "research/log_barrier/run.py": "34dd6474a996fdae9691b1031ef7db4c09f12f550a6708f91b77bbef75b1195e",
+    "research/log_barrier/sphere_dat.py": "ae15112e9a30dc0577ca9a69ce52035bf40b61916d9c2e52cb1ea49435993024",
+    "research/log_barrier/try_sphere.py": "c6594e56e119b823339b0b8f05aa01f9f52a23fd6dd7db15992c6efb32c30198",
+    "examples/configs/sphere.yaml": "5d2ba12d5a5b98897c2ab7565d783e479eab466eb07b493643f5ae6204b2a5ac",
+    "checkpoints/2026-12-05.pt": "2be06733c735120e89ad008b1a79e216290a3026db9b83d5cb6389e06b3c498f",
+    "config.yaml": "7df25a76bd0a36667c199dea723ce64dcf08b0fba024299a5d430a5dced36b40",
+    "infer.py": "11fe2fc48d0ba451886bb540807d9f05d52ac56cdd98a3df973fe768b6537ecb",
+    "examples/scenes.py": "8ce1d1b2f73cf8fc30097b83ac69c23c531debb8aeaa0eec8f5bfcddbd43bee2",
+    "nedo/config.py": "c9669ecb846e1e73be77afb7b1db099759edf01c7eb1fac56543c49857a6c1c5",
+    "nedo/model.py": "991ee2140cad2bad99ce27ffb5c2180ef6231c441296d26cd11754a5460c547b",
+    "nedo/scene.py": "6f8daf7e3ee485709d2fb0c6655926e4b0cd4d6613b9c35e6978d7132866c5aa",
+    "nedo/state.py": "502d78cbb4f8ab4623581b92de6bf3da9ac48a670bfd6959cf5ff13dfc23139b",
+    "nedo/warp_utils.py": "c049d514f1b2cb7f39fcac27c52a1794460c74cca519e309a1e55f9c9c41bd17",
+    "nedo/__init__.py": "a8c6a9648f67bcf79c7a8d5399a59f5d741fbacb3ba41756f6c1118d9c4739a9",
+    "nedo/collision/body.py": "dd320c293b88dbfedf2367cd0d66fbcfa3d094d7de960c7a87d083d1d09ab082",
+    "nedo/collision/dat.py": "a8da96798d0d9f30fbe43ac950af2114e74c6c4035a608a651e7cbdca5b44616",
+    "nedo/collision/hash.py": "55447390e9d19b2274f72f32a4058034555ad767ae9341d2b10a85b1d49e2c7a",
+    "nedo/collision/hash_kernels.py": "45531324069a4fa00b01235d2341d2518de34c88bc8f989562979902a1275de5",
+    "nedo/collision/joint.py": "0c2dc363c211ecde0bb37e2c9e09e89eb81bf907b573add0c28c52d76e0e6b2e",
+    "nedo/collision/separators.py": "5989c748041cf07269a21e7b5e0974e60875bc120672debfa447bb56780a7b8f",
+    "nedo/collision/topology.py": "a63c56946786c471f455d905d07a356535fe3ecde08c981a28820bda3275a3b4",
+    "nedo/collision/__init__.py": "020e9afce02b212ea1324183904e5752bda4255366ad4a34f3083316f10cbadb",
+    "nedo/energy/contact.py": "dbd149b582548e16098f3d90a9ff3abf781fa074534f8df43b10c5bae13acd92",
+    "nedo/energy/kernels.py": "bd2d48f31ef5201c75d9d92f34661e8fbc3823a02bd96b93c90be2fab3716470",
+    "nedo/energy/physical.py": "9f93b93d84c14f2ae175b892207efcb865da9bb96f77257578d4f5aa06026023",
+    "nedo/energy/stitch.py": "8da1836d4abfa477189bfabf320d466644dd24ff414aeabcb44790bf03750bd2",
+    "nedo/energy/tet.py": "001d924affd86badc2af6cab7ac0bd9dc7f8fce72980cef9fbb9240d7340d410",
+    "nedo/energy/__init__.py": "07c75e2883688a42d820106e30d681a86332ecc8ba6eab2e7b5f1adcd42d3b9e",
+    "nedo/nn/fused.py": "7d48bb45105f59637a819d833d506140387e82e2ec3a002053204b6f3a6b9b73",
+    "nedo/nn/network.py": "3f558e7ff9f342e1215aec995f743170f5b388580e28d68ee82e365b6609ab55",
+    "nedo/nn/__init__.py": "f919234ecdf7380d18e691874e76403564074a2e5561e36db81bcb970d5e976c",
+    "nedo/solver/graph.py": "248e241fffda04989f3a8dc5c7c213f4422e644fccbb00a0d7c91c55dd3d9773",
+    "nedo/solver/joint_body.py": "5d981e0b789d6cac94d1dcd4957791c01ff6f9d0b8bce6f7063fb91d0878a40d",
+    "nedo/solver/solver.py": "f00d905a50a4f8b86b6fa17b54844d9bea4589988e59715370a2231b7a991176",
+    "nedo/solver/__init__.py": "70ae63094f26ad7f447b353cc16f29cb4111995070df317e427e2cd8014bcb43",
+    "nedo/train/batch.py": "04dd6034c8714112f497dc18d6f8cd38dc1ebb8975b1ad080a4bc460443954dd",
+    "nedo/train/config.py": "eebbe5ea1b80757756dacd3d47a9b0bd909aac6d521efd8d329efb802ead8fed",
+    "nedo/train/dataset.py": "0b71ce95bfd2c9c5b51c78970ae306c23790f26e12ccdf17b6cae2c0660e2172",
+    "nedo/train/pool.py": "e9191fe464c3939bc4def69b85af60f298c9741e4dab9c4656cee1cad622c6d8",
+    "nedo/train/runner.py": "2dfc5b5f069dec413c2f5a7a3a26e8e5a7130431772d3046c5c800e545081f18",
+    "nedo/train/smpl.py": "96c6e1b3adb8b9365ac06a5644197be1ea840bb990fe2d5abe099363fd5dbd33",
+    "nedo/train/__init__.py": "6c84495400e24f46bdb2635c7b056af3424972041d2c557af3b50529d1ca69e1",
+    "research/garments/trigeo.py": "224cc66554ee01c7d702bc756181b0c96ec1c46b2e8522bb2d8b193277a4c79e",
+    "research/garments/crossings.py": "9e71b05a66e87233f8111b04436725f2f47704c6414d4982753491e7fcc36cce",
+    "research/garments/crossings.cpp": "933a0d05a3321bd125f82427dd249c40b549f268f0e2bc522e83ad7faa08bb10"
+  }
+}

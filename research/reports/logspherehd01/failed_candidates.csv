@@ -1,0 +1,2 @@
+source,law,trial,step,iteration,reason,gap_m,body_dist_mm,inter_dist_mm,floor_mm,witness_vertex,witness_step_start_mm,cpu_frozen_plane_mm,witness_candidate_distance_mm,hit,end_hit,uncertain,end_uncertain,body_hit,self_hit,inter_hit
+logspherehd01,log,3,48,4,invalid_gap,-1.27386738313362e-06,0.02015158170320914,0.6976533027326949,371.4701235294342,5047,1.873333255093758,-0.0012653241050011577,0.020151581703226295,0,0,0,0,0,0,0

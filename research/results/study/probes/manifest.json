@@ -1,0 +1,75 @@
+{
+  "config": {
+    "seed": 20261216,
+    "checkpoint": "checkpoints/2026-12-05.pt",
+    "repeats": 3,
+    "grid": {
+      "side": 1.0,
+      "density": 0.2,
+      "tri_ke": 10.0,
+      "tri_ka": 20.0,
+      "gravity": 9.81,
+      "stretch_m": 0.005
+    },
+    "failure": {
+      "n": 128,
+      "hz": 120,
+      "k": 80,
+      "variants": [
+        "fused",
+        "torch32",
+        "planar",
+        "cap",
+        "decrease"
+      ],
+      "cap_m": 0.0002
+    },
+    "modes": {
+      "n": [
+        16,
+        32,
+        64,
+        128
+      ],
+      "hz": 120,
+      "k": 40,
+      "initial_rms_m": 0.0001,
+      "stiffness": 40.0
+    }
+  },
+  "git": "8124a20d8c7964363c15894e8ec17691702f2ab3",
+  "tracked_changes": "",
+  "sha256": {
+    "checkpoints/2026-12-05.pt": "2be06733c735120e89ad008b1a79e216290a3026db9b83d5cb6389e06b3c498f",
+    "config.yaml": "7df25a76bd0a36667c199dea723ce64dcf08b0fba024299a5d430a5dced36b40",
+    "research/scripts/audit.py": "526d46bd217db765d0cc5c05f6981005d06d55b7ff4d877a9fd28b3dcb3ae348",
+    "research/scripts/baseline.py": "f4386601faa673e3520e489d0bf1bca58d4e260014491101c0a8a7840f90ba95",
+    "research/scripts/common.py": "97c8121acf4d12a792dc0d2d28add3b65c5e14cdca3a43f77d151bcffde1edd4",
+    "research/scripts/grid.py": "aac76c84f576b99947545b459ddce27bb4511f98a14e4ef46d5377f726e6296f",
+    "research/scripts/membrane.py": "49faf209426bcb6141b882793477c15fe43ba6e7305b4844d8b7ca7930138e53",
+    "research/scripts/probes.py": "33274b47930001713daa0ff64d2e95763d27659d2646974d796e5bccab2c87b1",
+    "examples/configs/ballet.yaml": "c194cf5d9e288fe91b104c01f2e2c569810e8912a06f540e84af8021d5fac7ae",
+    "examples/configs/basketball.yaml": "b6907090992e3210bc82d10bef41a4896a554a83a3d66beb76c363bcf9813930",
+    "examples/configs/beam-mass-ratio.yaml": "ac9b16abb50bcd80cbfc354debc31c027bf7c0e68bd6860df3d68f069b00a5fb",
+    "examples/configs/beam-stiffness-ratio.yaml": "cef11ae5979fdd64642f207e9a37f0b81da0af64c3c9d4e925d5009dbfaeaa3d",
+    "examples/configs/breakdancing.yaml": "493a8562ef8dc4e1835a7ab89ee14cb2bdee7d1223f82fcf40e1eab092600a01",
+    "examples/configs/franka.yaml": "d8fa6bcc3673ff80c6771257b574550f2f2babb1317f9261e4a2a9841fcc2350",
+    "examples/configs/jump.yaml": "0e6cd70edaa8df8d9f99a1ed6dfc4b0c2cdeaf3d3c1d19c604ff234a5adcb4ce",
+    "examples/configs/kick.yaml": "cad5a6a91925010b3ddadf0c86e5abef94b9e2c220c153161b3fe939ae50ab04",
+    "examples/configs/rumba.yaml": "fed0a22e5d98f95b02aa8461d4c01ce6a661576c2076dc4927798a9981b556b6",
+    "examples/configs/sphere.yaml": "5d2ba12d5a5b98897c2ab7565d783e479eab466eb07b493643f5ae6204b2a5ac",
+    "examples/configs/squishy-ball.yaml": "e20680c6690611c5af9e96b69b00be051fba5af62fd4d69ece04c379e2ac5647",
+    "examples/configs/teapot-flat.yaml": "821ed4e7d2203b4b13ef6db7e59802fafe9807e73946894f5083776c765bb0e1",
+    "examples/configs/teapot-random.yaml": "8e5b3f41589c91e41418ff74130d9054d9fb23f8a89fd1d88cb41f910d26ffc5",
+    "examples/configs/twist.yaml": "f289565ca28a8ff239aaa2d32d2ab5635725e35998f5c1d223d5bca8e41fa4b1",
+    "examples/configs/two-layers.yaml": "d7e417e24d10062e7a83993970a9d69417834b5605eb8ff0a7ce9802b674c1ae"
+  },
+  "gpu": "NVIDIA GeForce RTX 3060 Ti, 8192 MiB, 610.88",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.8 (tags/v3.11.8:db85d51, Feb  6 2024, 22:03:32) [MSC v.1937 64 bit (AMD64)]",
+  "torch": "2.14.1+cu126",
+  "cuda": "12.6",
+  "warp": "1.18.0",
+  "numpy": "1.26.4",
+  "scipy": "1.14.1"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "trial": 0,
+    "completed": 12,
+    "requested": 12,
+    "failure": null
+  },
+  {
+    "trial": 1,
+    "completed": 12,
+    "requested": 12,
+    "failure": null
+  },
+  {
+    "trial": 2,
+    "completed": 12,
+    "requested": 12,
+    "failure": null
+  },
+  {
+    "trial": 3,
+    "completed": 12,
+    "requested": 12,
+    "failure": null
+  }
+]

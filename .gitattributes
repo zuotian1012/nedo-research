@@ -1,0 +1,5 @@
+# Preserve the exact bytes of archived tables and the release checksums.
+* -text
+*.png binary
+*.mp4 binary
+*.jpg binary

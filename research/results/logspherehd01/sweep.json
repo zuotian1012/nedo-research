@@ -1,0 +1,32 @@
+{
+  "native": {
+    "intervals": 150,
+    "min_height_mm": 0.9611451625823975,
+    "initial_clear": true,
+    "hit": 0,
+    "body_hit": 0,
+    "self_hit": 0,
+    "inter_hit": 0,
+    "uncertain": 0,
+    "end_hit": 0,
+    "end_uncertain": 0
+  },
+  "log": {
+    "intervals": 150,
+    "min_height_mm": 0.46610796451568604,
+    "initial_clear": true,
+    "hit": 0,
+    "body_hit": 0,
+    "self_hit": 0,
+    "inter_hit": 0,
+    "uncertain": 0,
+    "end_hit": 0,
+    "end_uncertain": 0
+  },
+  "sha256": {
+    "research\\reports\\logspherehd01\\scan_hd.py": "50db55ac77472e736cf3ad01d49580a71c4656f4fb83b9ad4f16d80399c40a53",
+    "research\\five\\audit5.py": "f0b74a3bb29eb7118c9407192f04359f86c86f9fee9e4d181d088287122e989f",
+    "research\\five\\audit5.cpp": "dfd90dc4c4b3afcb6d661c8fc54d12138951fa93068226830b177a4dbeb3d535",
+    "research\\gpu_cipc\\swept_audit.cpp": "def5159ae7a4939b002f5a2cfcc36ee59d13adc8ae1f85b970ae058519840341"
+  }
+}

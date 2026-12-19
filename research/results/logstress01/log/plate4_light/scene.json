@@ -1,0 +1,57 @@
+{
+  "config": {
+    "network": {
+      "width": 96,
+      "depth": 1,
+      "initial_scale": 0.0001
+    },
+    "material": {
+      "density": 4.0,
+      "tri_ke": 20.0,
+      "tri_ka": 40.0,
+      "edge_ke": 0.0,
+      "friction": 0.0,
+      "cloth_friction": 0.0
+    },
+    "physics": {
+      "dt": 0.0033333333333333335,
+      "gravity": 0.0,
+      "damping_rate": 0.0,
+      "body_contact_radius": 0.002,
+      "body_contact_stiffness": 1000.0,
+      "cloth_contact_radius": 0.002,
+      "cloth_contact_stiffness": 1000.0,
+      "friction_eps": 0.01
+    },
+    "solver": {
+      "iterations": 15,
+      "cuda_graph": true,
+      "reuse_contacts": true,
+      "dat": true,
+      "query_radius": 0.02,
+      "dat_gamma": 0.85,
+      "initialization": "adaptive",
+      "rest_exclusion_radius": 0.0,
+      "filter_rings": 1,
+      "edge_eps": 1e-05,
+      "vt_buffer_size": null,
+      "ee_buffer_size": null,
+      "grid_row_reserve": null,
+      "graph_pair_reserve": null
+    }
+  },
+  "steps": 12,
+  "vertices": 81,
+  "faces": 128,
+  "body_faces": 1536,
+  "components": 2,
+  "law": "log",
+  "input_hash": {
+    "x": "5c2610fb2fd0e2a81ebcaf287dccbc6928707ac7360bafc03a541ced2ec85d16",
+    "v": "d586677db16406f74d87b90833f802c5d4d01fccf1217b4f306be983c6323135",
+    "f": "d9e376f6adb6b7c5654ddabd152ab4c23bab0daee79a2f704559ab8894148fbf",
+    "body": "f5215e4fb3c4dccc6a3895dadb0099f9574f99403687f12b386b0ea3b2571797",
+    "g": "3240b2ebc8c7ddb646aef4673af8ebb20f125985908082e9c70ce66822ff6a88",
+    "component": "7119f314d3837dac54bf984118de657f6f1e6dfd2a2b2a20510454f762dddf11"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "argv": [
+    "research/scripts/order_track.py",
+    "--id",
+    "ordertrack02",
+    "--cases",
+    "64_300",
+    "--classic"
+  ],
+  "head": "8124a20d8c7964363c15894e8ec17691702f2ab3",
+  "sha256": {
+    "research/configs/pilot.yaml": "2b26b10d95e5fb2330084bcd6fe3e03c031c1a0838743a53dfe13aaa20b8291f",
+    "checkpoints/2026-12-05.pt": "2be06733c735120e89ad008b1a79e216290a3026db9b83d5cb6389e06b3c498f",
+    "research/scripts/order_pilot.py": "58789611d985377dbdc051db01210571a579339620cdb67f71468b701f926dfc",
+    "research/scripts/membrane.py": "49faf209426bcb6141b882793477c15fe43ba6e7305b4844d8b7ca7930138e53",
+    "research/scripts/common.py": "97c8121acf4d12a792dc0d2d28add3b65c5e14cdca3a43f77d151bcffde1edd4",
+    "research/scripts/grid.py": "aac76c84f576b99947545b459ddce27bb4511f98a14e4ef46d5377f726e6296f",
+    "research/scripts/coarse.py": "cebdbafde707ce2d829c95ba5a6661392cb38602f44c802b6eeb5706f5f4d79c",
+    "research/results/study/grid/hang_64_300/trial_001/geometry.npz": "86fbb4d73d88922c870f03a0e37a1cec289b8b4ac7b1d4b6f0342f61ce0f52c6",
+    "research/results/study/grid/hang_128_300/trial_001/geometry.npz": "e526339ff2dfdf370d678542018c93414fb56a9f55cc7cbe7de5e5cb2e041401",
+    "research/results/study/grid/hang_64_120/trial_001/geometry.npz": "c79196b8d94fa21e077bda3b68f271bad79e963b9f9b9fe75eff182257838546",
+    "research/results/study/grid/hang_128_120/trial_001/geometry.npz": "ecda0d3c83829b2ceb2f71a241abdd7089b3aafc3d021ae531db2c244c8054da",
+    "research/scripts/order_cost.py": "9e4ba65d5a4a00cf2a93e38e2c157e3a1f13c485b046b9549290ab14c9b53ba0",
+    "research/results/orderpilot01/manifest.json": "393db4abaec3187d9b85898f2e4f317e599e4f2b6d685fd42178d5a4414759ff",
+    "research/results/orderpilot01/summary.csv": "c23e16090db11d487b958e34a3ce22188980619c12e3c630a67dc895692c69c0",
+    "research/scripts/order_track.py": "c1c20887eed89dda02b3c0f0359744e908f88651b8f21d8050a40fc397a18e4c",
+    "research/reports/motion/newton3d.py": "5244e24ba45a23e218af4d35bf584a220450b448cd5625eca3c5a6dae5714498"
+  },
+  "python": "3.11.8 (tags/v3.11.8:db85d51, Feb  6 2024, 22:03:32) [MSC v.1937 64 bit (AMD64)]",
+  "host": "Windows-10-10.0.26300-SP0",
+  "torch": "2.14.1+cu126",
+  "scipy": "1.14.1",
+  "numpy": "1.26.4",
+  "cases": [
+    "64_300"
+  ],
+  "arms": [
+    "PCG",
+    "C_PCG",
+    "PCG4",
+    "C_PCG4",
+    "NewtonCG"
+  ],
+  "threads": 1,
+  "interop": 1,
+  "seed": 20261216,
+  "warmup": 1,
+  "repeats": 3,
+  "device": "cpu",
+  "clock": "perf_counter_ns",
+  "shared_host": true,
+  "rel": 0.01,
+  "pos_m": 1e-06,
+  "cap_m": 0.0002,
+  "physical_s": 0.05,
+  "reference_rel": 5e-10
+}

@@ -1,0 +1,11 @@
+/build/
+.venv*/
+__pycache__/
+*.py[cod]
+*.log
+.env*
+.DS_Store
+*.pt
+*.pth
+*.npz
+*.dll

@@ -1,0 +1,63 @@
+[
+  {
+    "trial": 0,
+    "completed": 150,
+    "requested": 150,
+    "failure": null,
+    "peak_MiB": 2435.20458984375,
+    "seconds": 12.569980299624149
+  },
+  {
+    "trial": 1,
+    "completed": 150,
+    "requested": 150,
+    "failure": null,
+    "peak_MiB": 2516.95361328125,
+    "seconds": 12.078805400116835,
+    "poses_sha256": "2a77ba8a58064757bf2449e055b7e25ea2eb33df1cde162b6bfdcbde84da9fcf",
+    "geometry": {
+      "checked": 151,
+      "body_active": 0,
+      "same": 0,
+      "other": 0,
+      "uncertain": 0
+    }
+  },
+  {
+    "trial": 2,
+    "completed": 150,
+    "requested": 150,
+    "failure": null,
+    "peak_MiB": 2524.8671875,
+    "seconds": 12.410294099943712,
+    "poses_sha256": "d6be30395c292dffdd309780f6c0f1e8759b53f541dc4afdd7bcfd62cc4d79b1",
+    "geometry": {
+      "checked": 151,
+      "body_active": 0,
+      "same": 0,
+      "other": 0,
+      "uncertain": 0
+    }
+  },
+  {
+    "trial": 3,
+    "completed": 47,
+    "requested": 150,
+    "failure": {
+      "step": 48,
+      "iteration": 4,
+      "reason": "invalid_gap",
+      "gap_m": -1.27386738313362e-06
+    },
+    "peak_MiB": 2524.8671875,
+    "seconds": 2.465342300129123,
+    "poses_sha256": "76cfd28780c6968826ff4463cf876123e15e575d60489ae72f796aa52e25ddd3",
+    "geometry": {
+      "checked": 48,
+      "body_active": 0,
+      "same": 0,
+      "other": 0,
+      "uncertain": 0
+    }
+  }
+]
